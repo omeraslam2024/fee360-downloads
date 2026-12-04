@@ -8,17 +8,19 @@ This repository contains **only** the compiled installers (attached to each [Rel
 
 Latest version: **0.6.2** → [Releases](../../releases/latest). Free three-day (72-hour) trial, no registration needed.
 
-| Your Windows | Download this file |
-|---|---|
-| Windows 11, 64-bit | `Fee360-Win11-x64-0.6.2.exe` |
-| Windows 10, 64-bit | `Fee360-Win10-x64-0.6.2.exe` |
-| Windows 10, 32-bit | `Fee360-Win10-x86-0.6.2.exe` |
-| Windows 8.1, 64-bit | `Fee360-Win81-x64-0.6.2.exe` |
-| Windows 8.1, 32-bit | `Fee360-Win81-x86-0.6.2.exe` |
-| Windows 8, 64-bit | `Fee360-Win8-x64-0.6.2.exe` |
-| Windows 8, 32-bit | `Fee360-Win8-x86-0.6.2.exe` |
-| Windows 7 SP1, 64-bit | `Fee360-Win7-x64-0.6.2.exe` |
-| Windows 7 SP1, 32-bit | `Fee360-Win7-x86-0.6.2.exe` |
+| Your Windows | Download this file | Status |
+|---|---|---|
+| Windows 11, 64-bit | `Fee360-Win11-x64-0.6.2.exe` | Verified release |
+| Windows 10, 64-bit | `Fee360-Win10-x64-0.6.2.exe` | Compatibility preview |
+| Windows 10, 32-bit | `Fee360-Win10-x86-0.6.2.exe` | Compatibility preview |
+| Windows 8.1, 64-bit | `Fee360-Win81-x64-0.6.2.exe` | Compatibility preview |
+| Windows 8.1, 32-bit | `Fee360-Win81-x86-0.6.2.exe` | Compatibility preview |
+| Windows 8, 64-bit | `Fee360-Win8-x64-0.6.2.exe` | Compatibility preview |
+| Windows 8, 32-bit | `Fee360-Win8-x86-0.6.2.exe` | Compatibility preview |
+| Windows 7 SP1, 64-bit | `Fee360-Win7-x64-0.6.2.exe` | Compatibility preview |
+| Windows 7 SP1, 32-bit | `Fee360-Win7-x86-0.6.2.exe` | Compatibility preview |
+
+**Verified release** = tested on that Windows. **Compatibility preview** = the same program passed all tests on Windows 11, but the installer has not yet been tested on that Windows; please tell us about any problem.
 
 To find your Windows: press **Windows key + R**, type `winver`, press Enter (version); Settings → System → About, or Control Panel → System, shows "System type" (64-bit or 32-bit). If you run the wrong file, it tells you which one to download and closes without changing anything. Not supported: Windows on ARM, Windows RT, Vista, XP, Windows 7 without SP1.
 
