@@ -6,19 +6,19 @@ This repository contains **only** the compiled installers (attached to each [Rel
 
 ## Download — choose the file for your Windows
 
-Latest version: **0.6.3** → [Releases](../../releases/latest). Free three-day (72-hour) trial, no registration needed.
+Latest version: **0.6.4** → [Releases](../../releases/latest). Free three-day (72-hour) trial, no registration needed.
 
 | Your Windows | Download this file | Status |
 |---|---|---|
-| Windows 11, 64-bit | `Fee360-Win11-x64-0.6.3.exe` | Verified release |
-| Windows 10, 64-bit | `Fee360-Win10-x64-0.6.3.exe` | Compatibility preview |
-| Windows 10, 32-bit | `Fee360-Win10-x86-0.6.3.exe` | Compatibility preview |
-| Windows 8.1, 64-bit | `Fee360-Win81-x64-0.6.3.exe` | Compatibility preview |
-| Windows 8.1, 32-bit | `Fee360-Win81-x86-0.6.3.exe` | Compatibility preview |
-| Windows 8, 64-bit | `Fee360-Win8-x64-0.6.3.exe` | Compatibility preview |
-| Windows 8, 32-bit | `Fee360-Win8-x86-0.6.3.exe` | Compatibility preview |
-| Windows 7 SP1, 64-bit | `Fee360-Win7-x64-0.6.3.exe` | Compatibility preview |
-| Windows 7 SP1, 32-bit | `Fee360-Win7-x86-0.6.3.exe` | Compatibility preview |
+| Windows 11, 64-bit | `Fee360-Win11-x64-0.6.4.exe` | Verified release |
+| Windows 10, 64-bit | `Fee360-Win10-x64-0.6.4.exe` | Compatibility preview |
+| Windows 10, 32-bit | `Fee360-Win10-x86-0.6.4.exe` | Compatibility preview |
+| Windows 8.1, 64-bit | `Fee360-Win81-x64-0.6.4.exe` | Compatibility preview |
+| Windows 8.1, 32-bit | `Fee360-Win81-x86-0.6.4.exe` | Compatibility preview |
+| Windows 8, 64-bit | `Fee360-Win8-x64-0.6.4.exe` | Compatibility preview |
+| Windows 8, 32-bit | `Fee360-Win8-x86-0.6.4.exe` | Compatibility preview |
+| Windows 7 SP1, 64-bit | `Fee360-Win7-x64-0.6.4.exe` | Compatibility preview |
+| Windows 7 SP1, 32-bit | `Fee360-Win7-x86-0.6.4.exe` | Compatibility preview |
 
 **Verified release** = tested on that Windows. **Compatibility preview** = the same program passed all tests on Windows 11, but the installer has not yet been tested on that Windows; please tell us about any problem.
 
@@ -31,10 +31,10 @@ Windows 7, 8 and 8.1 no longer get Microsoft security updates, and the Fee360 ed
 The installers are not code-signed, so Windows SmartScreen may show "Windows protected your PC". Before running a file, check that its SHA-256 checksum matches the line for that file in [`SHA256SUMS.txt`](SHA256SUMS.txt) and in the release notes:
 
 ```
-certutil -hashfile Fee360-Win11-x64-0.6.3.exe SHA256
+certutil -hashfile Fee360-Win11-x64-0.6.4.exe SHA256
 ```
 
-(Use the exact name of the file you downloaded. On Windows 10/11 you can also use PowerShell: `Get-FileHash .\Fee360-Win11-x64-0.6.3.exe -Algorithm SHA256`.)
+(Use the exact name of the file you downloaded. On Windows 10/11 you can also use PowerShell: `Get-FileHash .\Fee360-Win11-x64-0.6.4.exe -Algorithm SHA256`.)
 
 Do not turn off Windows Defender, SmartScreen or your antivirus. If the checksum does not match, or you are unsure, do not run the file — contact us first.
 
